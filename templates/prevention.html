@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block title %}Prevention Tips{% endblock %}
+
+{% block content %}
+<section class="prevention-container">
+    <div class="container">
+        <h1>Skin Cancer Prevention</h1>
+        <p class="subtitle">Protect your skin and reduce your risk with these evidence-based strategies</p>
+        
+        <div class="tips-grid">
+            <div class="tip-card">
+                <div class="tip-image">
+                    <img src="{{ url_for('static', filename='images/sunscreen.jpg') }}" alt="Sunscreen Protection">
+                </div>
+                <div class="tip-content">
+                    <h3>Use Sunscreen Daily</h3>
+                    <p>Apply broad-spectrum SPF 30+ sunscreen every day, even when cloudy. Reapply every 2 hours when outdoors.</p>
+                </div>
+            </div>
+            
+            <div class="tip-card">
+                <div class="tip-image">
+                    <img src="{{ url_for('static', filename='images/hat.jpg') }}" alt="Protective Clothing">
+                </div>
+                <div class="tip-content">
+                    <h3>Wear Protective Clothing</h3>
+                    <p>Choose wide-brimmed hats, UV-blocking sunglasses, and clothing with UPF protection when in the sun.</p>
+                </div>
+            </div>
+            
+            <div class="tip-card">
+                <div class="tip-image">
+                    <img src="{{ url_for('static', filename='images/shade.jpg') }}" alt="Seek Shade">
+                </div>
+                <div class="tip-content">
+                    <h3>Seek Shade</h3>
+                    <p>Avoid direct sunlight between 10am-4pm when UV rays are strongest. Use umbrellas or canopies when outdoors.</p>
+                </div>
+            </div>
+            
+            <div class="tip-card">
+                <div class="tip-image">
+                    <img src="{{ url_for('static', filename='images/exam.jpg') }}" alt="Skin Self-Exams">
+                </div>
+                <div class="tip-content">
+                    <h3>Perform Regular Self-Exams</h3>
+                    <p>Check your skin monthly for new or changing moles using the ABCDE rule (Asymmetry, Border, Color, Diameter, Evolving).</p>
+                </div>
+            </div>
+            
+            <div class="tip-card">
+                <div class="tip-image">
+                    <img src="{{ url_for('static', filename='images/tanning.jpg') }}" alt="Avoid Tanning Beds">
+                </div>
+                <div class="tip-content">
+                    <h3>Avoid Tanning Beds</h3>
+                    <p>Tanning beds emit UV radiation that can be 10-15 times stronger than the midday sun, significantly increasing cancer risk.</p>
+                </div>
+            </div>
+            
+            <div class="tip-card">
+                <div class="tip-image">
+                    <img src="{{ url_for('static', filename='images/derm.jpg') }}" alt="Professional Exams">
+                </div>
+                <div class="tip-content">
+                    <h3>Get Professional Skin Checks</h3>
+                    <p>Schedule annual skin exams with a dermatologist, or more frequently if you're at higher risk.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="risk-factors">
+            <h2>Know Your Risk Factors</h2>
+            <div class="factors-grid">
+                <div class="factor">
+                    <i class="fas fa-user-shield"></i>
+                    <h4>Fair Skin</h4>
+                    <p>Less melanin means less natural protection</p>
+                </div>
+                <div class="factor">
+                    <i class="fas fa-burn"></i>
+                    <h4>Sunburns</h4>
+                    <p>History of blistering sunburns increases risk</p>
+                </div>
+                <div class="factor">
+                    <i class="fas fa-dna"></i>
+                    <h4>Family History</h4>
+                    <p>Genetic predisposition plays a role</p>
+                </div>
+                <div class="factor">
+                    <i class="fas fa-moon"></i>
+                    <h4>Moles</h4>
+                    <p>Many or unusual moles increase risk</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Early Detection Saves Lives</h1>
+            <p>Our AI-powered skin cancer detection tool helps you identify potential risks quickly and accurately.</p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('webcam') }}" class="btn btn-primary">Try Our Scanner</a>
+                <a href="{{ url_for('about') }}" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="{{ url_for('static', filename='images/hero-image.jpg') }}" alt="Skin Cancer Detection">
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <h2>Why Choose SkinCheck?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Fast Analysis</h3>
+                <p>Get results in seconds with our advanced AI technology.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Accurate Detection</h3>
+                <p>Our model is trained on thousands of images for reliable results.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-user-shield"></i>
+                <h3>Privacy Focused</h3>
+                <p>Your images are processed securely and never stored.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="how-it-works">
+    <div class="container">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Upload or Capture</h3>
+                <p>Take a photo or upload an image of the skin area you're concerned about.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>AI Analysis</h3>
+                <p>Our system processes the image using advanced machine learning algorithms.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Get Results</h3>
+                <p>Receive immediate feedback about potential risks and next steps.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2>Ready to Check Your Skin?</h2>
+        <p>Early detection is key to successful treatment. Don't wait - scan now.</p>
+        <a href="{{ url_for('webcam') }}" class="btn btn-primary">Start Scanning</a>
+    </div>
+</section>
+{% endblock %}

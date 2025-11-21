@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}About Us{% endblock %}
+
+{% block content %}
+<section class="about-container">
+    <div class="container">
+        <h1>About SkinCheck</h1>
+        
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Our Mission</h2>
+                <p>SkinCheck was founded with a simple goal: to make skin cancer detection more accessible to everyone. We believe that early detection saves lives, and our AI-powered tool helps identify potential risks quickly and accurately.</p>
+                
+                <h2>How It Works</h2>
+                <p>Our advanced machine learning model has been trained on thousands of skin lesion images to recognize patterns associated with various types of skin cancer. When you upload an image or use our webcam scanner, our system analyzes the visual characteristics and provides an instant assessment.</p>
+                
+                <h2>Our Technology</h2>
+                <p>Using state-of-the-art deep learning algorithms, SkinCheck can detect subtle patterns that might indicate skin cancer. Our model continuously improves as it processes more data, becoming more accurate over time.</p>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Accuracy Rate</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10,000+</span>
+                        <span class="stat-label">Images Analyzed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Availability</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-image">
+                <img src="{{ url_for('static', filename='images/about-image.jpg') }}" alt="About SkinCheck">
+            </div>
+        </div>
+   <!--
+        <div class="team-section">
+            <h2>Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                   <h3>Dr. Sarah Johnson</h3>
+                    <p>Chief Medical Officer</p>
+                    <p>Board-certified dermatologist with 15 years of experience</p>
+                </div>
+                <div class="team-member">
+                    <h3>Michael Chen</h3>
+                    <p>Lead AI Engineer</p>
+                    <p>Machine learning specialist with focus on medical imaging</p>
+                </div>
+                <div class="team-member">
+                    <h3>Emily Rodriguez</h3>
+                    <p>Product Manager</p>
+                    <p>Healthcare technology expert</p>
+                </div>
+            </div>
+        </div>
+    </div> -->
+</section>
+{% endblock %} 

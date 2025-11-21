@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Webcam Scanner{% endblock %}
+
+{% block content %}
+<section class="webcam-container">
+    <div class="container">
+        <h1>Skin Cancer Detection Scanner</h1>
+        <p>Use your webcam to scan a skin area for potential concerns</p>
+        
+        <div class="camera-box">
+            <video id="webcam" width="600" height="450" autoplay></video>
+        </div>
+        
+        <button id="capture-btn" class="btn btn-primary capture-btn">Capture Image</button>
+        
+        
+        <div id="result"></div>
+        
+        <div class="instructions">
+            <h3>How to get the best results:</h3>
+            <ul>
+                <li>Ensure good lighting on the area</li>
+                <li>Position the area close to the camera</li>
+                <li>Keep the camera steady when capturing</li>
+                <li>Focus on one lesion at a time</li>
+            </ul>
+            
+            <p class="disclaimer">
+                <strong>Disclaimer:</strong> This tool is for informational purposes only and 
+                is not a substitute for professional medical advice. Always consult 
+                a dermatologist for proper diagnosis.
+            </p>
+        </div>
+    </div>
+</section>
+{% endblock %}

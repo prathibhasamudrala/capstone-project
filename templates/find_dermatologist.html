@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Find Dermatologist{% endblock %}
+
+{% block content %}
+<section class="team-section">
+    <div class="container">
+        <h1>Meet Our Experts</h1>
+        <p>Our team is dedicated to ensuring safe and accurate skin health detection.</p>
+
+        <div class="team-grid">
+            <!-- Dr. Sarah Johnson -->
+            <div class="team-member">
+                <img src="{{ url_for('static', filename='images/sarah_johnson.jpg') }}" alt="Dr. Sarah Johnson">
+                <h3>Dr. Sarah Johnson</h3>
+                <p><strong>Chief Medical Officer</strong></p>
+                <p>Board-certified dermatologist with 15 years of clinical and research experience.</p>
+                <p>Specializes in melanoma, early skin cancer detection, and patient advocacy.</p>
+                <p>Graduated from Harvard Medical School.</p>
+                <p><strong>Email:</strong> <a href="mailto:sarah.johnson@dermacare.com">sarah.johnson@dermacare.com</a></p>
+                <a href="{{ url_for('book_appointment', doctor='Dr. Sarah Johnson') }}" class="btn btn-primary">Book Appointment</a>
+            </div>
+
+            <!-- Michael Chen -->
+            <div class="team-member">
+                <img src="{{ url_for('static', filename='images/michael_chen.jpg') }}" alt="Michael Chen">
+                <h3>Michael Chen</h3>
+                <p><strong>Lead AI Engineer</strong></p>
+                <p>Machine learning specialist with over 10 years of experience in medical imaging.</p>
+                <p>Developed core models for the skin cancer detection system.</p>
+                <p>Master’s in Computer Science from Stanford University.</p>
+                <p><strong>Email:</strong> <a href="mailto:michael.chen@dermacare.com">michael.chen@dermacare.com</a></p>
+                <a href="{{ url_for('book_appointment', doctor='Michael Chen') }}" class="btn btn-primary">Book Appointment</a>
+            </div>
+
+            <!-- Emily Rodriguez -->
+            <div class="team-member">
+                <img src="{{ url_for('static', filename='images/emily_rodriguez.jpg') }}" alt="Emily Rodriguez">
+                <h3>Emily Rodriguez</h3>
+                <p><strong>Product Manager</strong></p>
+                <p>Expert in healthcare technology and patient-focused digital solutions.</p>
+                <p>Led the development and deployment of this web-based diagnostic platform.</p>
+                <p>Graduate of MIT’s HealthTech Innovation Program.</p>
+                <p><strong>Email:</strong> <a href="mailto:emily.rodriguez@dermacare.com">emily.rodriguez@dermacare.com</a></p>
+                <a href="{{ url_for('book_appointment', doctor='Emily Rodriguez') }}" class="btn btn-primary">Book Appointment</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Us{% endblock %}
+
+{% block content %}
+<section class="contact-container">
+    <div class="container">
+        <h1>Contact Our Team</h1>
+        <p class="subtitle">Have questions or feedback? We'd love to hear from you.</p>
+        
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="info-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p>support@skincheck.com</p>
+                    <p>For general inquiries</p>
+                </div>
+                
+                <div class="info-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Us</h3>
+                    <p>(800) 555-1234</p>
+                    <p>Monday-Friday, 9am-5pm IST</p>
+                </div>
+                
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>123 Health Tech Way</p>
+                    <p>Hyderabad</p>
+                </div>
+                
+                <div class="social-links">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form id="contact-form" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <button class="faq-question">Is SkinCheck a replacement for seeing a dermatologist?</button>
+                <div class="faq-answer">
+                    <p>No, SkinCheck is not a replacement for professional medical advice. Our tool is designed to help identify potential concerns that should be evaluated by a board-certified dermatologist. We always recommend following up with a healthcare professional for any suspicious findings.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">How accurate is the SkinCheck analysis?</button>
+                <div class="faq-answer">
+                    <p>Our AI model has been trained on thousands of images and achieves approximately 95% accuracy in laboratory conditions. However, real-world accuracy may vary based on image quality and other factors. Results should always be verified by a medical professional.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">Is my personal health data secure?</button>
+                <div class="faq-answer">
+                    <p>Yes, we take privacy very seriously. All images are processed securely and are not stored permanently on our servers unless you choose to save them to your account. We comply with all HIPAA regulations and industry best practices for data security.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

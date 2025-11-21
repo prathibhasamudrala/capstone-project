@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block title %}Patient Stories{% endblock %}
+
+{% block content %}
+<section class="stories-container" </h1>
+        <p class="subtitle">Hear from people whose lives were changed by early detection</p>
+        
+        <div class="stories-grid">
+            <div class="story-card">
+                <div class="story-image">
+                    <img src="{{ url_for('static', filename='images/story1.jpg') }}" alt="David's Story">
+                </div>
+                <div class="story-content">
+                    <h3>David's Melanoma Journey</h3>
+                    <p>"I noticed a strange mole but almost didn't get it checked. Thanks to an app like this, I was prompted to see a doctor. It turned out to be early-stage melanoma. Early detection saved my life."</p>
+                    <a href="#" class="read-more">Read full story →</a>
+                </div>
+            </div>
+            
+            <div class="story-card">
+                <div class="story-image">
+                    <img src="{{ url_for('static', filename='images/story2.jpg') }}" alt="Maria's Story">
+                </div>
+                <div class="story-content">
+                    <h3>Maria's Basal Cell Carcinoma</h3>
+                    <p>"As a lifelong sun worshipper, I never thought about skin cancer. A friend convinced me to try this tool, which identified a suspicious spot. The biopsy confirmed basal cell carcinoma, but caught early enough for simple treatment."</p>
+                    <a href="#" class="read-more">Read full story →</a>
+                </div>
+            </div>
+            
+            <div class="story-card">
+                <div class="story-image">
+                    <img src="{{ url_for('static', filename='images/story3.jpg') }}" alt="James' Story">
+                </div>
+                <div class="story-content">
+                    <h3>James and His Family History</h3>
+                    <p>"With a family history of skin cancer, I'm vigilant about checking. This tool helped me track changes in a mole over time, leading to early diagnosis of a precancerous lesion."</p>
+                    <a href="#" class="read-more">Read full story →</a>
+                </div>
+            </div>
+            
+            <div class="story-card">
+                <div class="story-image">
+                    <img src="{{ url_for('static', filename='images/story4.jpg') }}" alt="Sarah's Story">
+                </div>
+                <div class="story-content">
+                    <h3>Sarah's Actinic Keratosis</h3>
+                    <p>"I thought it was just a rough patch of skin. The app flagged it as potentially serious, and my dermatologist confirmed it was actinic keratosis, a precancerous condition. Now I'm more careful about sun protection."</p>
+                    <a href="#" class="read-more">Read full story →</a>
+                </div>
+            </div>
+            
+            <div class="story-card">
+                <div class="story-image">
+                    <img src="{{ url_for('static', filename='images/story5.jpg') }}" alt="The Johnson Family">
+                </div>
+                <div class="story-content">
+                    <h3>The Johnson Family's Prevention Story</h3>
+                    <p>"After my diagnosis, we started using this app as a family. It's helped teach our kids about sun safety and the importance of monitoring their skin. Now it's part of our health routine."</p>
+                    <a href="#" class="read-more">Read full story →</a>
+                </div>
+            </div>
+            
+            <div class="story-card">
+                <div class="story-image">
+                    <img src="{{ url_for('static', filename='images/story6.jpg') }}" alt="Emma's Story">
+                </div>
+                <div class="story-content">
+                    <h3>Emma's False Alarm That Led to Discovery</h3>
+                    <p>"The app flagged a mole that turned out to be benign, but during the exam my doctor found a different spot I hadn't noticed. That one was early-stage squamous cell carcinoma."</p>
+                    <a href="#" class="read-more">Read full story →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="share-story">
+            <h2>Share Your Story</h2>
+            <p>Has early detection made a difference in your life? Your story could inspire others to take action.</p>
+            <a href="{{ url_for('contact') }}" class="btn btn-primary">Contact Us to Share</a>
+        </div>
+        
+        <div class="statistics">
+            <h2>By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">1 in 8</span>
+                    <span class="stat-label">Indians will develop skin disease in their lifetime.</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">95%</span>
+                    <span class="stat-label">5-year survival rate for early detected melanoma globally.</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1000s</span>
+                    <span class="stat-label">People diagnosed with skin cancer annually in india.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section> 
+
+
+{% endblock %}
