@@ -51,8 +51,11 @@ A Flask-based web application for skin cancer detection using AI/ML. This applic
    pip install flask werkzeug numpy pillow tensorflow-cpu
    ```
 
-5. **Ensure model file exists**
-   - Make sure `skin_cancer_detection_model.h5` is in the project root directory
+5. **Add the model file**
+   - The model file (`skin_cancer_detection_model.h5`) is not included in this repository due to GitHub's 100MB file size limit
+   - You need to obtain the trained model file separately and place it in the project root directory
+   - The model file should be approximately 111 MB
+   - **Note**: Without the model file, the application will not work properly
 
 ## Running the Application
 

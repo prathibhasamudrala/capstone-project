@@ -52,8 +52,8 @@ uploads/
 Thumbs.db
 desktop.ini
 
-# Model files (if too large, consider Git LFS)
-# skin_cancer_detection_model.h5
+# Model files (too large for GitHub - 110MB, exceeds 100MB limit)
+skin_cancer_detection_model.h5
 
 # Environment variables
 .env
